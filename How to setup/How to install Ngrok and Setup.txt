@@ -1,0 +1,17 @@
+install ngrok in their website
+
+	https://ngrok.com/download/windows
+
+sign in to their website, in the sidebar found "your authtoken". Copy the authtoken their.
+
+open cmd. Type
+
+	ngrok config add-authtoken <Your authtoken>
+
+replace with the copied authtoken. This will look like this
+
+ngrok config add-authtoken sdiufhsiuh454qa
+
+You may start the ngrok server by typing
+
+	ngrok http 4173

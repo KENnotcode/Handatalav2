@@ -1,0 +1,28 @@
+Install it in their website:
+
+	https://mariadb.org/download/
+
+after installation a pop up window will show up, click "next" to everything. Input a password when prompted. And check the box under that with the label "Enable access ...".
+
+You may then open cmd and input
+
+	MariaDB --version
+
+to verify if you have MariaDB installed. it should show the version of MariaDB.
+
+If it shows that "MariaDB is not recognized...", you should press the windows key + R on your keyboard. Type in "SystemPropertiesAdvanced" then enter. Click a button labeled "Environment Variables", under "System Variables"(the box below), find a variable called "Path" can be seen on the left side, click that, press the button "Edit", click the button "New". And paste this "C:\Program Files\MariaDB 13.0\bin". The version of MariaDB may change so check that in your file explorer. Then click the button "OK" to every window opened.
+
+
+
+Search for "cmd" and run it as administrator. Type in
+
+	net start MariaDB
+
+and
+
+	MariaDB -u root -p
+
+enter the password you set up.
+
+
+You may now paste their the schema.

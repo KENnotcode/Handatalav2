@@ -1,0 +1,25 @@
+Firstly, you need to download node.js
+
+After downloading and decompressing the project in the drive, run
+
+	npm ci
+
+to download all dependencies.
+
+You need to install MariaDB and Ngrok. Follows tutorials online.
+Or maybe read the other files "How to install MariaDB" and "How to install Ngrok and Setup"
+
+start MariaDB, and copy the schema found under the folder named "db". You should be able to find a file named "schema.sql". Paste that into MariaDB.
+
+have 3 separate cmd terminals
+- first terminal, run this
+-- npm run server
+
+- second terminal
+-- npm run build
+-- npm run preview
+
+- third terminal
+-- ngrok http 4173
+
+Copy the URL seen when you run "npm run preview" into Chrome, other browsers may not work well. Or copy the URL sent by ngrok in the terminal where you run the command, should be under the "forwarding" label.
